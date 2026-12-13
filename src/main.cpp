@@ -76,29 +76,29 @@ const ModeStyle* activeModeStylesConst() {
 }
 
 void resetDefaultMultiModeStyles() {
-  multiModeStyles[0] = ModeStyle{"idle",       "Idle",                 "pulse",  CRGB(255, 255, 255), 25, 0, DEFAULT_SCAN_WIDTH};
+  multiModeStyles[0] = ModeStyle{"idle",       "Idle",                 "pulse",  CRGB(194, 245, 255),  1, 0, DEFAULT_SCAN_WIDTH};
   multiModeStyles[1] = ModeStyle{"heating",    "Heating",              "flow",   CRGB(255, 130, 0),   55, 0, DEFAULT_SCAN_WIDTH};
-  multiModeStyles[2] = ModeStyle{"cooling",    "Cooling",              "pulse",  CRGB(0, 185, 255),   25, 0, DEFAULT_SCAN_WIDTH};
+  multiModeStyles[2] = ModeStyle{"cooling",    "Cooling",              "pulse",  CRGB(0, 185, 255),    1, 0, DEFAULT_SCAN_WIDTH};
   multiModeStyles[3] = ModeStyle{"printing",   "Printing",             "steady", CRGB(255, 255, 255), 50, 0, DEFAULT_SCAN_WIDTH};
-  multiModeStyles[4] = ModeStyle{"paused",     "Paused",               "pulse",  CRGB(255, 175, 0),   40, 0, DEFAULT_SCAN_WIDTH};
+  multiModeStyles[4] = ModeStyle{"paused",     "Paused",               "pulse",  CRGB(255, 175, 0),   20, 0, DEFAULT_SCAN_WIDTH};
   multiModeStyles[5] = ModeStyle{"complete",   "Complete",             "steady", CRGB(0, 255, 0),     50, DEFAULT_COMPLETE_HOLD_SEC, DEFAULT_SCAN_WIDTH};
   multiModeStyles[6] = ModeStyle{"error",      "Error",                "pulse",  CRGB(255, 0, 0),     75, 0, DEFAULT_SCAN_WIDTH};
   multiModeStyles[7] = ModeStyle{"wifi_conn",  "Wi-Fi Connecting",     "wigwag", CRGB(255, 175, 0),   45, 0, DEFAULT_SCAN_WIDTH};
   multiModeStyles[8] = ModeStyle{"mr_conn",    "Moonraker Connecting", "wigwag", CRGB(20, 130, 255),  45, 0, DEFAULT_SCAN_WIDTH};
-  multiModeStyles[9] = ModeStyle{"restarting", "Restarting",           "wigwag", CRGB(170, 0, 255),   55, 0, DEFAULT_SCAN_WIDTH};
+  multiModeStyles[9] = ModeStyle{"restarting", "Restarting",           "scan",   CRGB(170, 0, 255),   55, 0, 1};
 }
 
 void resetDefaultSingleModeStyles() {
-  singleModeStyles[0] = ModeStyle{"idle",       "Idle",                 "pulse",  CRGB(255, 255, 255), 20, 0, 1};
+  singleModeStyles[0] = ModeStyle{"idle",       "Idle",                 "pulse",  CRGB(194, 245, 255), 1, 0, 1};
   singleModeStyles[1] = ModeStyle{"heating",    "Heating",              "steady", CRGB(255, 130, 0),   50, 0, 1};
-  singleModeStyles[2] = ModeStyle{"cooling",    "Cooling",              "pulse",  CRGB(0, 185, 255),   30, 0, 1};
+  singleModeStyles[2] = ModeStyle{"cooling",    "Cooling",              "pulse",  CRGB(0, 185, 255),   1, 0, 1};
   singleModeStyles[3] = ModeStyle{"printing",   "Printing",             "steady", CRGB(255, 255, 255), 50, 0, 1};
-  singleModeStyles[4] = ModeStyle{"paused",     "Paused",               "pulse",  CRGB(255, 130, 0),   45, 0, 1};
+  singleModeStyles[4] = ModeStyle{"paused",     "Paused",               "pulse",  CRGB(255, 130, 0),   20, 0, 1};
   singleModeStyles[5] = ModeStyle{"complete",   "Complete",             "steady", CRGB(0, 255, 0),     50, DEFAULT_COMPLETE_HOLD_SEC, 1};
   singleModeStyles[6] = ModeStyle{"error",      "Error",                "blink",  CRGB(255, 0, 0),     85, 0, 1};
   singleModeStyles[7] = ModeStyle{"wifi_conn",  "Wi-Fi Connecting",     "blink",  CRGB(0, 185, 255),   55, 0, 1};
   singleModeStyles[8] = ModeStyle{"mr_conn",    "Moonraker Connecting", "blink",  CRGB(0, 185, 255),   80, 0, 1};
-  singleModeStyles[9] = ModeStyle{"restarting", "Restarting",           "pulse",  CRGB(170, 0, 255),   70, 0, 1};
+  singleModeStyles[9] = ModeStyle{"restarting", "Restarting",           "pulse",  CRGB(170, 0, 255),   55, 0, 1};
 }
 
 void resetAllDefaultModeStyles() {
